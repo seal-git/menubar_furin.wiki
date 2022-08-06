@@ -1,1 +1,1 @@
-Welcome to the menubar_furin wiki!
+[クラス説明](https://github.com/seal-git/menubar_furin/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E8%AA%AC%E6%98%8E)
